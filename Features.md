@@ -14,7 +14,6 @@ Mit dem Spawner können Gegner in die Welt gesetzt werden. Es können sowohl glo
 Level werden in einer externen Datei gespeichert. Sie halten alle Informationen, die für ein Spiel erforderlich sind:
 * Die zur Verfügung stehenden Arten von **Tetro**s
 * Die Größe der Welt
-* Die angezeigte Größe eines Feldes
 * Die Art des **Feld**es an jeder Stelle der Welt
 * Die Position des **Spieler**s
 * Eine Liste aller **Item**s
