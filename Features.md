@@ -2,7 +2,7 @@
 Tetro-Steine können aus einer Datei ausgelesen werden. Daraufhin werden sie in der rechten Seite angezeigt, von wo aus sie vom Spieler auf das Spielfeld gezogen werden. Auf dem Spielfeld wiederum kann der **Spieler** und einige **Gegner** diese Tetros benutzen, um sich auf sonst unbegehbarem Boden zu bewegen.
 ***
 ## Spieler
-Der Spieler kann durch die Tastatur mit den Tasten W-A-S-D bewegt werden. Er kann sich hauptsächlich auf den vorher gelegten Objekten bewegen. Der Spieler kann eine **Waffe** halten, mit der er Gegner angreifen und töten kann.
+Der Spieler kann durch die Tastatur mit den Tasten W-A-S-D bewegt werden. Er kann sich hauptsächlich auf den vorher gelegten Objekten bewegen.
 ***
 ## Level
 Level werden in einer externen Datei gespeichert. Sie halten alle Informationen, die für ein Spiel erforderlich sind:
